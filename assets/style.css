@@ -1,0 +1,38 @@
+/* Tipografía y comportamiento general */
+body {
+  font-family: 'Inter', sans-serif;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Scrollbar fino y discreto en móviles/desktop */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 4px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 2px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+/* Safe-area para iPhone con notch */
+.safe-area-bottom {
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+/* Fondo del home con transición suave */
+#home-screen {
+  background-image: url('https://placehold.co/600x1200/000000/FFFFFF?text=Carga+tu+foto');
+  background-size: cover;
+  background-position: center;
+  transition: background-image 0.5s ease-in-out;
+}
+
+/* Ocultamos nativamente el input, lo disparamos con la label */
+#bg-uploader {
+  display: none;
+}

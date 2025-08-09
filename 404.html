@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Redirigiendo…</title>
+  <meta name="robots" content="noindex">
+</head>
+<body>
+  <p>Redirigiendo a la página principal…</p>
+  <script>
+    (function () {
+      var parts = window.location.pathname.split('/');
+      parts.pop(); // quita '404.html' u hoja actual
+      var base = window.location.origin + parts.join('/') + '/';
+      window.location.replace(base);
+    })();
+  </script>
+</body>
+</html>
